@@ -1,1 +1,1 @@
-window.OLYFIN_API = "https://thickness-proven-burns-sys.trycloudflare.com";
+window.OLYFIN_API = "https://judicial-oil-ignored-presents.trycloudflare.com";
